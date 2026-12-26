@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0369a1,100:22d3ee&height=230&section=header&text=Aman%20Shafaqat&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20QA%20Automation%20%7C%20React%20%C2%B7%20Next.js%20%C2%B7%20TypeScript&descAlignY=60&descSize=16" alt="Aman Shafaqat" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0369a1,100:22d3ee&height=230&section=header&text=Aman%20Shafaqat&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cyber%20Security%20%7C%20Full-Stack%20Developer%20%7C%20QA%20Automation&descAlignY=60&descSize=16" alt="Aman Shafaqat" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Hey+there%2C+I%27m+Aman+%F0%9F%91%8B;Building+real-world+web+apps;Testing+with+Playwright+%2B+Vitest;Open+to+work+%E2%80%94+onsite+%2B+remote" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Hey+there%2C+I%27m+Aman+%F0%9F%91%8B;Applying+for+MS+in+Cyber+Security;Building+secure+web+apps;Testing+with+Playwright+%2B+Vitest;Open+to+work+%E2%80%94+onsite+%2B+remote" alt="Typing intro" />
 
 <br/>
 
@@ -10,6 +10,8 @@
 <a href="https://www.linkedin.com/in/amanshafaqat"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://amnnportfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Visit-0284c7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:amanshafaqt@gmail.com"><img src="https://img.shields.io/badge/Email-Me-0891b2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<img src="https://komarev.com/ghpvc/?username=amanshafaqat&label=Profile%20views&color=0284c7&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/amanshafaqat?label=Followers&style=for-the-badge&color=0369a1" alt="Followers" />
 
 </div>
 
@@ -21,7 +23,8 @@ BS Software Engineering graduate from **UMT, Lahore (2026)**. I build full-stack
 
 - Based in **Lahore, Pakistan**
 - **Open to work: onsite + remote**, and open to relocate
-- Focus: **Full-Stack Development, Frontend, QA Automation**
+- Focus: **Cyber Security, Full-Stack Development, QA Automation**
+- Applying for **MS in Cyber Security**
 - I care about clean APIs, secure auth, and testing failure cases, not only happy paths
 - English professional, Urdu native
 
@@ -31,6 +34,7 @@ BS Software Engineering graduate from **UMT, Lahore (2026)**. I build full-stack
 | --- | --- |
 | **Full-Stack** | React and Next.js apps, Node.js and NestJS APIs, Python and Flask backends |
 | **QA Automation** | Playwright end-to-end tests, Vitest unit tests, auth and form flow testing |
+| **Cyber Security** | OWASP Top 10, secure auth, RBAC, access control, SOC and incident response interest |
 | **Secure Backend** | JWT and refresh tokens, Google OAuth, RBAC, Zod validation, rate limiting |
 | **Data** | PostgreSQL, MySQL, MongoDB, SQLite, Prisma, REST APIs |
 
@@ -58,6 +62,18 @@ BS Software Engineering graduate from **UMT, Lahore (2026)**. I build full-stack
 <img src="https://img.shields.io/badge/REST%20APIs-Backend-0f172a?style=flat-square" alt="REST APIs" />
 
 </div>
+
+---
+
+## Cyber security focus
+
+Applying for **MS in Cyber Security**. My work so far:
+
+- **SentinelOps-AI** — AI SOC analyst and incident response copilot
+- **Secure Web App** — OWASP Top 10 mitigations, tested against common attack cases
+- **Secure auth** — JWT and refresh-token sessions, RBAC, Helmet, rate limiting, Zod validation
+- **Cyber simulations** — Deloitte, Commonwealth Bank and Mastercard, Forage
+- Learning path: web security, SOC basics, secure coding, AI in security
 
 ---
 
@@ -120,6 +136,12 @@ Authentication, admin dashboard, REST API and input validation.
 <br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=amanshafaqat&theme=tokyo-night&bg_color=020617&color=22d3ee&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="Contribution activity" />
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=amanshafaqat&theme=tokyonight" alt="Profile details" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=amanshafaqat&theme=tokyonight" alt="Most commit language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amanshafaqat&theme=tokyonight" alt="Repos per language" />
 
 </div>
 
