@@ -97,12 +97,14 @@ Vitest tests and a Playwright end-to-end test for field detection, autofill and 
 
 ### [SentinelOps-AI](https://github.com/amanshafaqat/SentinelOps-AI) — AI SOC Analyst Copilot
 AI-powered security operations and incident response copilot for cyber threats.
-Secure backend work with JWT sessions, RBAC, Helmet and rate limiting.
-**Stack:** Python, NestJS, TypeScript, PostgreSQL
+Detection rules, correlation, incidents, JWT auth, RBAC and tenant isolation.
+**Stack:** Python, FastAPI, PostgreSQL
+**Live demo:** https://sentinelops-ai-amanshafaqat.vercel.app
 
 ### [Niva AI](https://github.com/amanshafaqat/niva-ai-mental-wellness) — AI Mental Wellness App
-AI companion with text and voice interaction, Google OAuth, and guardian and admin panels.
-**Stack:** Next.js, TypeScript, Google OAuth
+AI companion with text and voice interaction, Google OAuth, privacy-first guardian panels, Groq chat with demo fallback.
+**Stack:** React, TypeScript, Express, Prisma, Google OAuth
+**Live demo:** https://niva-ai-wellness-amanshafaqat.vercel.app
 
 ### [Secure Web App](https://github.com/amanshafaqat/SecureWebApp) — OWASP Security Project
 OWASP Top 10 mitigations for SQL injection, password hashing, session tokens and access control. Tested against common attack cases.
