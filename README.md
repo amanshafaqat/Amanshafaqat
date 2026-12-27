@@ -114,6 +114,20 @@ OWASP Top 10 mitigations for SQL injection, password hashing, session tokens and
 Authentication, admin dashboard, REST API and input validation.
 **Stack:** Flask, Python, SQLite, RBAC
 
+### [Secure Auth API](https://github.com/amanshafaqat/secure-auth-api) — JWT + RBAC
+Express TypeScript auth API, refresh rotation, bcrypt, Zod, rate limiting, 10 tests.
+**Stack:** Node.js, Express, TypeScript, JWT, Vitest
+
+### [QA Automation Lab](https://github.com/amanshafaqat/qa-automation-lab) — Testing + Security
+Vitest and Playwright tests for login, validation, XSS and SQL injection cases.
+**Stack:** TypeScript, Vitest, Playwright
+**Live demo:** https://qa-automation-lab-xi.vercel.app
+
+### [Dev Job Tracker](https://github.com/amanshafaqat/dev-job-tracker) — React Job Pipeline
+Job tracker with filters, stats and localStorage, tested core logic.
+**Stack:** React, TypeScript, Vite, Vitest
+**Live demo:** https://dev-job-tracker-lake.vercel.app
+
 ---
 
 ## Certifications
