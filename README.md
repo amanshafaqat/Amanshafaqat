@@ -115,7 +115,7 @@ Authentication, admin dashboard, REST API and input validation.
 **Stack:** Flask, Python, SQLite, RBAC
 
 ### [Secure Auth API](https://github.com/amanshafaqat/secure-auth-api) — JWT + RBAC
-Express TypeScript auth API, refresh rotation, bcrypt, Zod, rate limiting, 10 tests.
+Express TypeScript auth API, refresh rotation, bcrypt, Zod, rate limiting, 10 tests. **Live demo:** https://secure-auth-api-amanshafaqat.vercel.app/health
 **Stack:** Node.js, Express, TypeScript, JWT, Vitest
 
 ### [QA Automation Lab](https://github.com/amanshafaqat/qa-automation-lab) — Testing + Security
